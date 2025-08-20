@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Pizzaria - Gerenciamento de Pedidos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li class="caixa-menu"><a href="cardapio.html">Cardápio</a>
+            <div class="menu-item">
+                <a href="cardapioPzzTra.html" target="_blank">Pizzas Tradicionais</a>
+                <a href="cardapioPzzEsp.html" target="_blank">Pizzas Especiais</a>
+                <a href="cardapioPzzDoc.html" target="_blank">Pizzas Doces</a>
+                <a href="bebidas.html" target="_blank">Bebidas</a>
+            </div>
+        </li>
+        <li><a href="Contato.html">Contato</a></li>
+        <li class="logo"><img src="imagens/df980d7f-b762-469a-8722-6cc9dbd028e0.png" alt=""  width="70px" height="70px" ></li>
+    </ul>
+  </nav>
+  
+  <br>
+  <br>
+  <center><div class="imagen"><img src="imagens/download.jpg" alt="" height="px"></div></center>
+  <center><h1>Pizzaria</h1></center>
+
+  <section id="cliente">
+    <h2>Fazer Pedido</h2>
+    <form id="formPedido">
+      <label>
+          Nome do Cliente:
+      <input type="text" id="nomeCliente" required>
+      </label>
+      <br>
+
+      <label>
+        Sabor da Pizza - Metade 1:
+        <select id="saborPizza1" required>
+          <option value="">Escolha o Sabor</option>
+          <optgroup label="Pizzas Tradicionais">
+            <option value="Calabresa" data-preco="35.00">Calabresa</option>
+            <option value="Frango com Catupiry" data-preco="38.00">Frango com Catupiry</option>
+            <option value="Portuguesa" data-preco="40.00">Portuguesa</option>
+            <option value="Quatro Queijos" data-preco="42.00">Quatro Queijos</option>
+            <option value="Mussarela" data-preco="32.00">Mussarela</option>
+            <option value="Brócolis" data-preco="35.00">Brócolis</option>
+            <option value="Palmito" data-preco="44.00">Palmito</option>
+          </optgroup>
+          <optgroup label="Pizzas Especiais">
+            <option value="Vegetariana" data-preco="37.00">Vegetariana</option>
+            <option value="Marguerita" data-preco="39.00">Marguerita</option>
+          </optgroup>
+          <optgroup label="Pizzas Doces">
+            <option value="Chocolate" data-preco="36.00">Chocolate</option>
+            <option value="Banana com Canela" data-preco="34.00">Banana com Canela</option>
+            <option value="Romeu e Julieta" data-preco="35.00">Romeu e Julieta</option>
+            <option value="Morango com Leite Condensado" data-preco="41.00">Morango com Leite Condensado</option>
+            <option value="Nutella" data-preco="52.00">Nutella</option>
+            <option value="Nutella com Ouro Branco" data-preco="55.00">Nutella com Ouro Branco</option>
+            <option value="Chocolate com Morango" data-preco="48.00">Chocolate com Morango</option>
+          </optgroup>
+        </select>
+      </label>
+      <br>
+      <label>
+        Sabor da Pizza - Metade 2:
+        <select id="saborPizza2" required>
+          <option value="">Escolha o Sabor</option>
+          <optgroup label="Pizzas Tradicionais">
+            <option value="Calabresa" data-preco="37.00">Calabresa</option>
+            <option value="Frango com Catupiry" data-preco="40.00">Frango com Catupiry</option>
+            <option value="Portuguesa" data-preco="41.00">Portuguesa</option>
+            <option value="Quatro Queijos" data-preco="43.00">Quatro Queijos</option>
+            <option value="Mussarela" data-preco="35.00">Mussarela</option>
+            <option value="Brócolis" data-preco="39.00">Brócolis</option>
+            <option value="Palmito" data-preco="45.00">Palmito</option>
+          </optgroup>
+          <optgroup label="Pizzas Especiais">
+            <option value="Vegetariana" data-preco="38.00">Vegetariana</option>
+            <option value="Marguerita" data-preco="40.00">Marguerita</option>
+          </optgroup>
+          <optgroup label="Pizzas Doces">
+            <option value="Chocolate" data-preco="39.00">Chocolate</option>
+            <option value="Banana com Canela" data-preco="35.00">Banana com Canela</option>
+            <option value="Romeu e Julieta" data-preco="35.00">Romeu e Julieta</option>
+            <option value="Morango com Leite Condensado" data-preco="42.00">Morango com Leite Condensado</option>
+            <option value="Nutella" data-preco="52.00">Nutella</option>
+            <option value="Nutella com Ouro Branco" data-preco="58.00">Nutella com Ouro Branco</option>
+            <option value="Chocolate com Morango" data-preco="48.00">Chocolate com Morango</option>
+          </optgroup>
+        </select>
+      </label>
+      <br>
+
+      <label>
+        Bebida (opcional):
+        <select id="bebida" class="bebida">
+          <option value="">Escolha uma Bebida</option>
+          <optgroup label="Refrigerantes 2 Litros">
+          <option value="Pepsi" data-preco="8.00">Pepsi - R$ 8,00</option>
+          <option value="Coca-Cola" data-preco="8.00">Coca-Cola - R$ 8,00</option>
+          <option value="Sukita Uva" data-preco="6.50">Sukita Uva - R$ 6,50</option>
+          <option value="Sukita Laranja" data-preco="6.50">Sukita Laranja - R$ 6,50</option>
+          <option value="Guaraná" data-preco="7.00">Guaraná - R$ 7,00</option>
+          <option value="Sprite" data-preco="6.50">Sprite - R$ 6,50</option>
+          </optgroup>
+          <optgroup label="Sucos">
+          <option value="Suco de Laranja" data-preco="6.00">Suco de Laranja - R$ 6,00</option>
+          <option value="Suco de Maracujá" data-preco="6.50">Suco de Maracujá - R$ 6,50</option>
+          <option value="Suco de Morango" data-preco="7.00">Suco de Morango - R$ 7,00</option>
+          <option value="Suco de Abacaxi" data-preco="6.50">Suco de Abacaxi - R$ 6,50</option>
+          <option value="Suco de Uva" data-preco="6.00">Suco de Uva - R$ 6,00</option>
+          </optgroup>
+        </select>
+      </label>
+      <br>
+      
+      <label>Valor Pago: R$ <input type="number" id="valorPago" readonly required></label><br>
+      <button type="submit">Fazer Pedido</button>
+    </form>
+  </section>
+
+<section id="cozinha">
+  <h2>Tempo Médio para finalização do Pedido</h2>
+  <p>Tempo Médio de Preparo: <span id="tempoMedio">0.00</span> minutos</p> 
+  <button id="limparCozinha">Limpar Pedidos da Cozinha</button>
+  <ul id="pedidosCozinha"></ul>
+</section>
+
+
+  <section id="caixa">
+    <h2>Valor final</h2>
+    <button id="limparCaixa">Limpar Pedidos do Caixa</button>
+    <ul id="pedidosCaixa"></ul>
+    <p>Total Recebido: R$ <span id="totalRecebido">0.00</span></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
